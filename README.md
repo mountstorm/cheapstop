@@ -190,7 +190,7 @@ Search for items across stores.
 
 ## 📝 License
 
-MIT - Built for Smart City Hackathon 2025
+Built for Smart City Track EMORY HACKS Hackathon 2025 FALL
 
 ## 🤝 Contributing
 
