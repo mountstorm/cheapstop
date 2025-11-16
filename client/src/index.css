@@ -1,0 +1,149 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Patrick+Hand&family=Permanent+Marker&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-cartoon-bg font-display bg-paper;
+    cursor: url("https://www.vexels.com/png-svg/preview/263271/money-business-bill-icon"), auto;
+  }
+}
+
+@layer components {
+  .btn-cartoon {
+    @apply px-6 py-3 font-black text-lg transition-all duration-200
+           shadow-sketch hover:-translate-y-1
+           active:translate-y-0 active:shadow-sketch
+           border-4 border-black
+           transform rotate-[-0.5deg] hover:rotate-[0.5deg];
+  }
+
+
+  .btn-primary {
+    @apply btn-cartoon bg-cartoon-primary text-white
+           hover:bg-red-500 rounded-wonky;
+  }
+
+  .btn-secondary {
+    @apply btn-cartoon bg-cartoon-secondary text-white
+           hover:bg-teal-400 rounded-sketch;
+  }
+
+  .card-cartoon {
+    @apply bg-white p-6 border-4 border-black
+           shadow-sketch hover:shadow-cartoon-hover
+           transition-all duration-200
+           rounded-wonky
+           transform rotate-[-0.3deg] hover:rotate-[0.2deg];
+  }
+
+  .input-cartoon {
+    @apply px-4 py-3 border-4 border-black
+           text-lg font-medium focus:outline-none focus:ring-4
+           focus:ring-cartoon-accent transition-all
+           rounded-sketch bg-white;
+  }
+
+  .badge-cartoon {
+    @apply px-4 py-2 rounded-full border-2 border-black
+           font-bold text-sm shadow-sm;
+  }
+
+  /* Stickman illustrations */
+  .stickman-title {
+    @apply font-stickman text-6xl;
+    text-shadow: 3px 3px 0px rgba(0,0,0,0.2);
+  }
+}
+
+/* Hand-drawn line animation */
+@keyframes draw-line {
+  from {
+    stroke-dashoffset: 1000;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+/* Wiggle animation for stickman elements */
+@keyframes wiggle-stick {
+  0%, 100% { transform: rotate(-1deg); }
+  25% { transform: rotate(1deg); }
+  50% { transform: rotate(-0.5deg); }
+  75% { transform: rotate(0.5deg); }
+}
+
+/* Custom animations */
+@keyframes bounce-in {
+  0% {
+    transform: scale(0.5) rotate(-3deg);
+    opacity: 0;
+  }
+  50% {
+    transform: scale(1.05) rotate(1deg);
+  }
+  100% {
+    transform: scale(1) rotate(-0.5deg);
+    opacity: 1;
+  }
+}
+
+@keyframes wiggle {
+  0%, 100% {
+    transform: rotate(-1deg);
+  }
+  25% {
+    transform: rotate(1deg);
+  }
+  75% {
+    transform: rotate(-0.5deg);
+  }
+}
+
+.animate-bounce-in {
+  animation: bounce-in 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.animate-wiggle {
+  animation: wiggle 0.5s ease-in-out infinite;
+}
+
+.animate-wiggle-stick {
+  animation: wiggle-stick 2s ease-in-out infinite;
+}
+
+/* Loading spinner with sketchy style */
+.loader {
+  border: 4px solid #f3f3f3;
+  border-top: 4px solid #FF6B6B;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  animation: spin 1s linear infinite;
+  box-shadow: 0 0 0 3px rgba(0,0,0,0.1);
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Sketch underlines */
+.sketch-underline {
+  position: relative;
+}
+
+.sketch-underline::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: currentColor;
+  border-radius: 50%;
+  transform: scaleY(0.5) rotate(-1deg);
+}

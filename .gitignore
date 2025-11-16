@@ -1,0 +1,41 @@
+# ─── DEPENDENCIES ─────────────────────────────
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# ─── ENVIRONMENT VARIABLES ────────────────────
+.env
+.env.*
+!.env.example
+
+# ─── BUILD OUTPUTS ────────────────────────────
+dist/
+build/
+client/dist/
+
+# ─── LOG FILES ────────────────────────────────
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ─── IDE / EDITOR SETTINGS ────────────────────
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# ─── OS-SPECIFIC FILES ────────────────────────
+.DS_Store
+Thumbs.db
+
+# ─── TEMPORARY FILES / CACHE ──────────────────
+*.tmp
+*.swp
+*.swo
+*~
+.cache/
