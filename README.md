@@ -1,4 +1,4 @@
-# 🛒 CheapStop - Smart City Hackathon Project
+# 🛒 ValueStop (CheapStop) - Smart City Hackathon Project
 
 **Find the cheapest groceries near you in seconds!**
 
